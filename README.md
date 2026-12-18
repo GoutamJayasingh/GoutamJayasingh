@@ -2,7 +2,7 @@
 
 <h1 align="center">Goutam Jayasingh</h1>
 <p align="center">
-  <strong>Software Engineering · Full-Stack · Backend · Agentic AI</strong><br/>
+  <strong>Software Engineering · Full-Stack · Backend · AI && LLM Engineering</strong><br/>
 </p>
 
 <p align="center">
